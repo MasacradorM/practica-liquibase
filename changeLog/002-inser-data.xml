@@ -1,0 +1,16 @@
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog">
+
+    <changeSet id="2" author="oscar">
+        <insert tableName="usuarios">
+            <column name="nombre" value="Juan"/>
+            <column name="email" value="juan@email.com"/>
+        </insert>
+
+        <insert tableName="usuarios">
+            <column name="nombre" value="Maria"/>
+            <column name="email" value="maria@email.com"/>
+        </insert>
+    </changeSet>
+
+</databaseChangeLog>
